@@ -1,0 +1,25 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Customer data
+server/data/
+*.db
+*.db-*
+*.sqlite*
+
+# Builds and dependencies
+node_modules/
+dist/
+coverage/
+
+# Logs, OS, editors, tools
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.claude/
